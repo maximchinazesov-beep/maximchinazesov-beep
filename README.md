@@ -6,6 +6,6 @@ Dusk & Shine main author, system and web programmer (junior in c++), good in lua
 - 📂 **Check out my latest research:** [BYOVD Lab](./BYOVD)
 - 📁 **Check latest project:** [ADMVGG Dumper](./ADMVGG-Dumper-parser-Cleaner)
 
-🔥 *Dusk & Shine* got 1k members in september! [discord](https://discord.com/duskshine) got 1.3k users in 13 oct! 1.5k users november 2026
+🔥 *Dusk & Shine* got 1k members in september! [discord](https://discord.com/duskshine) got 1.3k users in 13 oct! 1.5k users november 2026! 1.8k users 17 dec 2026
 
 ⭐ Illusio started 6 nov! [Repo](./getillusio)
